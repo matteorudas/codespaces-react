@@ -1,0 +1,105 @@
+body {
+    background: linear-gradient(140deg, #eaf3fb, #d9e8f3);
+    font-family: 'Segoe UI', sans-serif;
+    margin: 0;
+}
+
+.contenedor{
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+form {
+    background: #ffffff;
+    padding: 40px 45px;
+    border-radius: 18px;
+    width: 380px;
+    box-shadow:  0 12px 28px rgba(0, 0, 0, 0.10);
+    transition: 0.25s ease;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+form:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 18px 35px rgba(0, 0, 0, 0.15);
+}
+
+form h1 {
+    text-align: center;
+    color: #2d4f67;
+    margin-bottom: 5px;
+    font-weight: 600;
+}
+
+.error {
+    background: #ffdfdf;
+    color: #c0392b;
+    padding: 10px;
+    border-radius: 10px;
+    text-align: center;
+    font-size: 14px;
+}
+
+form input {
+    width: 100%;
+    padding: 13px 15px;
+    font-size: 15px;
+    border: 1px solid #bdd0e0;
+    border-radius: 12px;
+    background: #f7fafe;
+    transition: 0.2s ease;   
+}
+
+form input:focus {
+    outline: none;
+    border-color: #4f8cc9;
+    box-shadow: 0 0 6px rgba(79, 140, 201, 0.4);
+}
+
+.recordar input[type="checkbox"] {
+    accent-color: #4f8cc9;
+    width: 16px;
+    height: 16px;
+    
+}
+
+.nusuario a:hover {
+    color: #3c76ac;
+    text-decoration: underline;
+}
+
+button {
+    background: #4f8cc9;
+    color: white;
+    border: none;
+    padding: 13px;
+    font-size: 16px;
+    border-radius: 12px;
+    cursor: pointer;
+    transition:  0.2s ease;
+}
+
+button:hover {
+    background: #3c76ac;
+    transform: translateY(-2px);
+}
+
+button:disabled {
+    background: #9eb7d3;
+    cursor: not-allowed;
+}
+
+.nvusuario {
+    text-align: center;
+    font-size: 14px;
+    color: #2d4f67;
+}
+
+.nvusuario p {
+    margin: 0;
+}
